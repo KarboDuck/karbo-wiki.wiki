@@ -1,0 +1,3 @@
+Для быстрой синхронизации...
+
+> mkdir %AppData%\karbowanec & curl -LO bootstrap.karbo.io/latest.tar.gz && tar xzf latest.tar.gz -C %AppData%\karbowanec & del latest.tar.gz
