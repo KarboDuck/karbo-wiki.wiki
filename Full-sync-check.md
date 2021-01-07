@@ -1,6 +1,6 @@
 Как убедиться что кошелек карбо полностью синхронизирован, для правильного отображения баланса.
 
-1. Скачайте последнюю версию Karbo QT Wallet Classic из [karbo.io/download](https://karbo.io/download/)
+1. Скачайте последнюю доступную на сайте версию Karbo QT Wallet Classic из [karbo.io/download](https://karbo.io/download/)
 
 ![Annotation 2021-01-07 190651](https://user-images.githubusercontent.com/53382906/103921828-9e7ea980-511b-11eb-9200-7ad23e2f0eca.png)
 
