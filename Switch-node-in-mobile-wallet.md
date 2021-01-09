@@ -11,4 +11,4 @@
 
 3. Закройте кошелек (пункт меню `close`) и откройте его заново, чтобы подключиться к новому серверу.
 
-![](https://user-images.githubusercontent.com/53382906/101024143-5ef0fa80-357c-11eb-82c0-2e4b5cbd71ce.jpg)
+![101024143-5ef0fa80-357c-11eb-82c0-2e4b5cbd71ce](https://user-images.githubusercontent.com/53382906/104110040-72f6ed00-52dc-11eb-8c86-96e8535aa2a3.jpg)
