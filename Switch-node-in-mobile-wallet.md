@@ -1,5 +1,5 @@
 Если в мобильном кошельке не происходит подключение:
-* убедитесь что у вас установленая последняя версия кошелька. [play.google.com/store/apps/details?id=org.karbo.karbon](https://play.google.com/store/apps/details?id=org.karbo.karbon)
+* убедитесь что у вас установленая [последняя версия кошелька](https://play.google.com/store/apps/details?id=org.karbo.karbon)
 * поменяйте адрес ноды.
 
 1. Для этого зайдите в настройки и в поле "**Node address**" впишите один из следующих адресов:
