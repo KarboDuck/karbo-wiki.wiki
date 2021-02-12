@@ -9,10 +9,10 @@
 
 **На биржах** необходима регистрация, но во многих случаях это более предпочтительный способ покупки. Для новичков проще всего заходить через гривну на:
 
-* https://richamster.com/trade/KRB_UAH/    (поддержка - t.me/richamster_chat)
+* https://richamster.com/trade/KRB_UAH/    (поддержка - [t.me/richamster_chat](t.me/richamster_chat))
 * https://btc-trade.com.ua/stock/krb_uah   (поддержка - зеленая кнопка с надписью "Помощь" на самом сайте)
-* https://www.occe.io/exchange/krb_uah     (поддержка - t.me/occeio)
-* https://www.cryptex24.io/trade/KRB&UAHG  (поддержка - t.me/joinchat/Bz6oOFVb_kmYmRzgS7F8tw)
+* https://www.occe.io/exchange/krb_uah     (поддержка - [t.me/occeio](t.me/occeio))
+* https://www.cryptex24.io/trade/KRB&UAHG  (поддержка - [t.me/joinchat/Bz6oOFVb_kmYmRzgS7F8tw](t.me/joinchat/Bz6oOFVb_kmYmRzgS7F8tw))
 
 Через Биткоин в Карбо можно зайти на:
 * https://tradeogre.com/exchange/BTC-KRB
