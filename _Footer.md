@@ -2,5 +2,9 @@
 
 
 
-
 # Кошельки
+
+* [Как понять что синхронизация кошелька завершена?](https://github.com/KarboDuck/karbo-wiki/wiki/Full-sync-check)
+* [Как переключить ноду в мобильном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Switch-node-in-mobile-wallet)
+* [Как подключиться к ноде в десктопном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Connect-to-remote-node)
+* [Ложное срабатывание антивируса](https://github.com/KarboDuck/karbo-wiki/wiki/Antivirus-blocking-karbo-wallet)
