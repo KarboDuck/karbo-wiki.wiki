@@ -1,4 +1,4 @@
-![photo_2021-02-14_14-59-35](https://user-images.githubusercontent.com/53382906/107877544-cf4dbd80-6ed5-11eb-83fd-4e455ed744f8.jpg)
+![photo_2021-02-14_14-59-35](https://user-images.githubusercontent.com/53382906/107877620-37040880-6ed6-11eb-87e3-bf38d55d3893.jpg)
 
 Манифест Карбо(ванца) - https://pastebin.com/QnbmUkVf
 
