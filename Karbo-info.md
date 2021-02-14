@@ -1,9 +1,9 @@
 ![photo_2021-02-14_14-59-35](https://user-images.githubusercontent.com/53382906/107877620-37040880-6ed6-11eb-87e3-bf38d55d3893.jpg)
 
-Манифест Карбо(ванца) - https://pastebin.com/QnbmUkVf
+[Манифест Карбо(ванца)](https://pastebin.com/QnbmUkVf) - https://pastebin.com/QnbmUkVf
 
-Базовая информация на оф. сайте - https://karbo.io/ua/info
+[Базовая информация на оф. сайте](https://karbo.io/ua/info)
 
-Фото - https://drive.google.com/drive/u/0/folders/18TH0b5rmYzRU6RE-mZWnkiut1-NwVIGr
+[Фото](https://drive.google.com/drive/u/0/folders/18TH0b5rmYzRU6RE-mZWnkiut1-NwVIGr)
 
-Видео - https://www.youtube.com/c/KarboWorld/videos
+[Видео](https://www.youtube.com/c/KarboWorld/videos)
