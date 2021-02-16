@@ -24,3 +24,11 @@
 
 [karbo.io/?address=KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh#address](explorer.karbo.io/?address=KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh#address)
 
+Информация которую сразу можно получить если вы с кем-то совершили Биткоин-транзакцию и автоматически узнали его адрес:
+1. Общее кол-во транзакций `32`
+2. Общая сумма полученных Биткоинов `0.23534720 BTC`
+3. Текущий баланс адреса `0.00 BTC`
+4. Даты каждой из транзакций часто с точностью до минут `2018-05-18 15:23`
+5. Биткоин адреса с которых приходили транзакции `1AVL2ssCQ7YDQQXaxuaKpRNRhvu6nA6hp8`
+
+![firefox_hvShakYua5](https://user-images.githubusercontent.com/53382906/108100459-9ad13180-708e-11eb-80e8-dd0f6212009d.png)
