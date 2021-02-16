@@ -23,7 +23,7 @@
 
 ![firefox_hvShakYua5](https://user-images.githubusercontent.com/53382906/108100459-9ad13180-708e-11eb-80e8-dd0f6212009d.png)
 
-[blockchain.com/btc/address/338E4EYVNBohzLg8zimAHEpL6rsyJADwzU](www.blockchain.com/btc/address/338E4EYVNBohzLg8zimAHEpL6rsyJADwzU)
+[blockchain.com/btc/address/338E4EYVNBohzLg8zimAHEpL6rsyJADwzU](blockchain.com/btc/address/338E4EYVNBohzLg8zimAHEpL6rsyJADwzU)
 
 Информация которую можно сразу получить если вы с кем-то совершили Биткоин-транзакцию или просто нашли его адрес в Интернете:
 1. Общее кол-во транзакций `32`
