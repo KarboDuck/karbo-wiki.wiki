@@ -1,18 +1,18 @@
 Payment ID - идентификатор платежа следующего вида:
 
-`936fdeb92613f203e934e5c1c10d2497b6ba4b0896e0a7be119dd8f1d3e1fa45`
+`f3ea1e1049549f7d74fd6a2ccf00041895e3aeb42464ef106322a650cc7e340d`
 
 Payment ID обязателен на некоторых биржах, например BTC-trade.
 
 * Вот так выглядит запрос на пополнение биржы BTC-trade. Видно что биржа выдает два реквизита: адрес пополнения и Payment ID.
 
-![firefox_Z5B9Dxs5yv](https://user-images.githubusercontent.com/53382906/108031646-e2799e00-7039-11eb-8aef-7c7119aa0171.png)
+![firefox_9ClQ78QEaV](https://user-images.githubusercontent.com/53382906/108033367-94b26500-703c-11eb-943c-6ea17f50d778.png)
 
 
 
 * Поэтому не забывайте в кошельке перед отправкой указать оба значения.
 
-![anGgyAxqMZ](https://user-images.githubusercontent.com/53382906/108032172-bad70580-703a-11eb-8b96-78627edecc58.png)
+![KarbowanecWallet_FqvB0mrZx3](https://user-images.githubusercontent.com/53382906/108033558-d8a56a00-703c-11eb-9a4c-3f68ad984942.png)
 
 
 В то же время, некоторые биржы, например Richamster, не требуют Payment ID. И для перевода в кошельке нужно вводить только адрес.
