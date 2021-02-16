@@ -18,3 +18,9 @@
 
 Адрес Карбо `KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh`
 
+Теперь в эксплорерах (сайты, позволяющие получать информацию из блокчейна монеты) введем эти адреса.
+
+[blockchain.com/btc/address/338E4EYVNBohzLg8zimAHEpL6rsyJADwzU](www.blockchain.com/btc/address/338E4EYVNBohzLg8zimAHEpL6rsyJADwzU)
+
+[karbo.io/?address=KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh#address](explorer.karbo.io/?address=KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh#address)
+
