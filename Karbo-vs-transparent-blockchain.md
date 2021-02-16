@@ -9,3 +9,12 @@
 2. суммам переводов
 3. биткоин-адресам с которых и на которые были сделаны переводы
 4. к кол-ву биткоинов на этом адресе
+
+Разберем это на примере. Зайдем на страницу skrypin.ua и в разделе "[Помощь](https://skrypin.ua/help/)" скопируем адреса Карбо и Биткоин для донатов.
+
+![firefox_lAtydyXNiS](https://user-images.githubusercontent.com/53382906/108099889-d7505d80-708d-11eb-9028-dde872524ab2.png)
+
+Адрес Биткоин `338E4EYVNBohzLg8zimAHEpL6rsyJADwzU`
+
+Адрес Карбо `KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh`
+
