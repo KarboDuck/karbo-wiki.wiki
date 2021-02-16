@@ -11,3 +11,4 @@
 
 # Биржы
 * [Узнать статус транзакции Карбо на бирже](https://github.com/KarboDuck/karbo-wiki/wiki/Check-deposit-on-exchange)
+* [Что такое Payment ID](https://github.com/KarboDuck/karbo-wiki/wiki/Payment-ID)
