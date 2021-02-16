@@ -4,6 +4,8 @@
 
 [Базовая информация на оф. сайте](https://karbo.io/ua/info)
 
+[Фундаментальное отличие между Карбо и Биткоин](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-vs-transparent-blockchain)
+
 [Фото](https://drive.google.com/drive/u/0/folders/18TH0b5rmYzRU6RE-mZWnkiut1-NwVIGr)
 
 [Видео](https://www.youtube.com/c/KarboWorld/videos)
