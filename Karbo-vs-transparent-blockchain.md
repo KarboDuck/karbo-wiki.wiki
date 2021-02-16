@@ -20,9 +20,9 @@
 
 Теперь в эксплорерах (сайты, позволяющие получать информацию из блокчейна монеты) введем эти адреса.
 
-[blockchain.com/btc/address/338E4EYVNBohzLg8zimAHEpL6rsyJADwzU](www.blockchain.com/btc/address/338E4EYVNBohzLg8zimAHEpL6rsyJADwzU)
+![firefox_hvShakYua5](https://user-images.githubusercontent.com/53382906/108100459-9ad13180-708e-11eb-80e8-dd0f6212009d.png)
 
-[karbo.io/?address=KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh#address](explorer.karbo.io/?address=KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh#address)
+[blockchain.com/btc/address/338E4EYVNBohzLg8zimAHEpL6rsyJADwzU](www.blockchain.com/btc/address/338E4EYVNBohzLg8zimAHEpL6rsyJADwzU)
 
 Информация которую сразу можно получить если вы с кем-то совершили Биткоин-транзакцию и автоматически узнали его адрес:
 1. Общее кол-во транзакций `32`
@@ -30,5 +30,10 @@
 3. Текущий баланс адреса `0.00 BTC`
 4. Даты каждой из транзакций часто с точностью до минут `2018-05-18 15:23`
 5. Биткоин адреса с которых приходили транзакции `1AVL2ssCQ7YDQQXaxuaKpRNRhvu6nA6hp8`
+6. Сумма перевода в каждой конкретной транзакции `0.01004219 BTC`
+Помимо этого есть другая информация. Дата первой и последней транзакции показывает когда кошелек стал активным, и сохраняется ли на нем активность до сих пор, и т.д.
 
-![firefox_hvShakYua5](https://user-images.githubusercontent.com/53382906/108100459-9ad13180-708e-11eb-80e8-dd0f6212009d.png)
+
+
+
+[karbo.io/?address=KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh#address](explorer.karbo.io/?address=KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh#address)
