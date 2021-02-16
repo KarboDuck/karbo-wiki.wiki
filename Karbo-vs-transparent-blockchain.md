@@ -21,9 +21,11 @@
 
 Теперь в эксплорерах (сайты позволяющие получать информацию из блокчейна монеты) введем эти адреса.
 
+### Биткоин
+
 ![firefox_hvShakYua5](https://user-images.githubusercontent.com/53382906/108100459-9ad13180-708e-11eb-80e8-dd0f6212009d.png)
 
-[blockchain.com/btc/address/338E4EYVNBohzLg8zimAHEpL6rsyJADwzU](blockchain.com/btc/address/338E4EYVNBohzLg8zimAHEpL6rsyJADwzU)
+[blockchain.com/btc/address/338E4EYVNBohzLg8zimAHEpL6rsyJADwzU](https://blockchain.com/btc/address/338E4EYVNBohzLg8zimAHEpL6rsyJADwzU)
 
 Информация которую можно сразу получить если вы с кем-то совершили Биткоин-транзакцию или просто нашли его адрес в Интернете:
 1. Общее кол-во транзакций `32`
@@ -32,18 +34,25 @@
 4. Даты каждой транзакции часто с точностью до минут `2018-05-18 15:23`
 5. Биткоин адреса с которых приходили транзакции `1AVL2ssCQ7YDQQXaxuaKpRNRhvu6nA6hp8`
 6. Сумма перевода по каждой конкретной транзакции `0.01004219 BTC`
-Помимо этого есть и другая информация. Дата первой и последней транзакции показывает когда кошелек стал активным, и сохраняется ли на нем активность до сих пор, и т.д.
+* Помимо этого есть и другая информация. Дата первой и последней транзакции показывает когда кошелек стал активным, и сохраняется ли на нем активность до сих пор, и т.д.
 
+### Карбо
 
 ![firefox_o6OMocKflI](https://user-images.githubusercontent.com/53382906/108101582-18497180-7090-11eb-8a5c-d0a2c6f190a1.png)
 
-[karbo.io/?address=KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh#address](explorer.karbo.io/?address=KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh#address)
+[karbo.io/?address=KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh#address](https://explorer.karbo.io/?address=KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh#address)
 
 Перед анализом адреса Карбо сделаем важное уточнение. Знать чужой адрес Карбо можно только если вы отправляете на него транзакцию и человек сам сказал вам этот адрес или разместил его где-то на веб-сайте. Если вы получаете транзакцию в Карбо, то вы не сможете узнать с какого адреса она пришла.
 
 Информация которую можно в принципе получить зная адрес Карбо:
 
 1. Формат адреса правильный. То есть адрес введен без опечаток и является корректным.
+
+
+
+
+***
+
 
 В этом и заключается фундаментальное различие закрытых и открытых блокчейнов. В Биткоин вся ваша финансовая история лежит фактически в открытом доступе. Вам даже не надо называть кому-то свой адрес Биткоин для того, чтобы другая сторона его узнала. Как только вы совершите транзакцию с этой стороной (например магазином, обменником или другим человеком) он автоматически получает ваш адрес и сразу увидит его баланс и всю остальную информацию.
 
