@@ -34,6 +34,12 @@
 Помимо этого есть другая информация. Дата первой и последней транзакции показывает когда кошелек стал активным, и сохраняется ли на нем активность до сих пор, и т.д.
 
 
-
+![firefox_o6OMocKflI](https://user-images.githubusercontent.com/53382906/108101582-18497180-7090-11eb-8a5c-d0a2c6f190a1.png)
 
 [karbo.io/?address=KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh#address](explorer.karbo.io/?address=KikEW6ZDohm9PPMYBhpGC4FozbgZCGp4qce8bMtNkXBPWm4vJqDYe3rJodfBKQpBigPxLbUXEnzebdMBfLhD3NFM58RJPkh#address)
+
+Сначала важное уточнение. Знать чужой адрес Карбо можно только если вы отправляете на него транзакцию и человек сам сказал вам этот адрес или разместил его где-то на веб-сайте. Если вы получаете транзакцию в Карбо, то вы не сможете увидеть с какого адреса она пришла.
+
+Информация которую можно в принципе получить зная адрес Карбо:
+
+1. Формат адреса правильный. То есть адрес введен без опечаток и является корректным.
