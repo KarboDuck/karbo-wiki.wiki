@@ -1,4 +1,5 @@
 * [Где купить Карбо?](https://github.com/KarboDuck/karbo-wiki/wiki/Where-to-buy-Karbo%3F)
+* [Фундаментальное отличие между прозрачным Биткоином и анонимным Карбованцем](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-vs-transparent-blockchain)
 
 
 # Кошельки
