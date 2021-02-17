@@ -4,7 +4,7 @@
 * [Фундаментальное отличие между прозрачным Биткоином и анонимным Карбованцем](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-vs-transparent-blockchain)
 
 
-# Кошельки
+# Кошелек
 
 * [Как понять что синхронизация кошелька завершена](https://github.com/KarboDuck/karbo-wiki/wiki/Full-sync-check)
 * [Как переключить ноду в мобильном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Switch-node-in-mobile-wallet)
@@ -14,6 +14,6 @@
 * [Как восстановить кошелек Карбо](https://github.com/KarboDuck/karbo-wiki/wiki/Restore-Karbo-Wallet)
 
 
-# Биржи
+# Биржа
 * [Узнать статус транзакции Карбо на бирже](https://github.com/KarboDuck/karbo-wiki/wiki/Check-deposit-on-exchange)
 * [Что такое Payment ID](https://github.com/KarboDuck/karbo-wiki/wiki/Payment-ID)
