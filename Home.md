@@ -1,1 +1,1 @@
-Welcome to the karbo-wiki wiki!
+Welcome to the karbo-wiki!
