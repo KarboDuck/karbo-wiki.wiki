@@ -13,6 +13,7 @@
 * [Ложное срабатывание антивируса](https://github.com/KarboDuck/karbo-wiki/wiki/Antivirus-blocking-karbo-wallet)
 * [Как создать резервную копию кошелька](https://github.com/KarboDuck/karbo-wiki/wiki/Wallet-Backup)
 * [Как восстановить кошелек Карбо](https://github.com/KarboDuck/karbo-wiki/wiki/Restore-Karbo-Wallet)
+* [Где хранится блокчейн Карбо и как его перенести на другой диск](https://github.com/KarboDuck/karbo-wiki/wiki/Blockchain-location)
 
 
 # Биржа
