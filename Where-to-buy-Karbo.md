@@ -16,7 +16,7 @@
 * [occe.io/exchange/krb_uah](https://www.occe.io/exchange/krb_uah)     (поддержка - [t.me/occeio](https://t.me/occeio))
 * [cryptex24.io/trade/KRB&UAHG](https://www.cryptex24.io/trade/KRB&UAHG)  (поддержка - [t.me/joinchat/Bz6oOFVb_kmYmRzgS7F8tw](https://t.me/joinchat/Bz6oOFVb_kmYmRzgS7F8tw))
 
-## Биржи (через Биткоин):
+## Биржи (через биткоин):
 * [tradeogre.com/exchange/BTC-KRB](https://tradeogre.com/exchange/BTC-KRB)
 * [crex24.com/exchange/KRB-BTC](https://crex24.com/exchange/KRB-BTC)
 * [richamster.com/trade/KRB_BTC](https://richamster.com/trade/KRB_BTC)
