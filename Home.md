@@ -19,6 +19,7 @@
 # Мобильный кошелек
 * [Как переключить ноду в мобильном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Switch-node-in-mobile-wallet)
 * [Мобильный кошелек говорит что введен неправильный пароль](https://github.com/KarboDuck/karbo-wiki/wiki/Mobile-wallet-restore)
+* [Как перенести кошелек на мобильный телефон](https://github.com/KarboDuck/karbo-wiki/wiki/Move-wallet-to-mobile)
 
 # Биржа
 * [Узнать статус транзакции Карбо на бирже](https://github.com/KarboDuck/karbo-wiki/wiki/Check-deposit-on-exchange)
