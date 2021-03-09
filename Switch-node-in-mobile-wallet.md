@@ -4,11 +4,11 @@
 
 1. Для этого зайдите в настройки и в поле `Node address` впишите один из адресов ниже. Выбирайте адрес из списка наугад, чтобы распределить между ними нагрузку:
 
-        * karbo.xyz
-        * free.rublin.org
-        * karbonode.top
-        * 144.91.94.65
-        * [последняя версия кошелька](https://play.google.com/store/apps/details?id=org.karbo.karbon)
+ * karbo.xyz
+ * free.rublin.org
+ * karbonode.top
+ * 144.91.94.65
+ * [Список других онлайн нод](https://explorer.karbo.io/#nodes)
 
 2. В поле `Node port` впишите - `32348`
 
