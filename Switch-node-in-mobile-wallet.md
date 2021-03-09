@@ -8,6 +8,7 @@
         * free.rublin.org
         * karbonode.top
         * 144.91.94.65
+        * Список онлайн нод - [explorer.karbo.io/#nodes](https://explorer.karbo.io/#nodes)
 
 2. В поле `Node port` впишите - `32348`
 
