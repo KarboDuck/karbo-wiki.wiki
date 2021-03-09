@@ -8,7 +8,7 @@
         * free.rublin.org
         * karbonode.top
         * 144.91.94.65
-        * [Список онлайн нод](https://explorer.karbo.io/)
+        * [последняя версия кошелька](https://play.google.com/store/apps/details?id=org.karbo.karbon)
 
 2. В поле `Node port` впишите - `32348`
 
