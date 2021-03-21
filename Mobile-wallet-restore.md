@@ -2,7 +2,7 @@
 
 ![firefox_fuyTjI43k4](https://user-images.githubusercontent.com/53382906/111900071-0d8c4e80-8a39-11eb-98ed-1669a0ac16d0.png)
 
-### 2) Попробуйте удалить Karbo Mobile с телефона и заново установить программу из [Google Play](https://play.google.com/store/apps/details?id=org.karbo.karbon). Часто это решает проблемы с подключением и открытием кошелька.
+### 2) Попробуйте удалить Karbo Mobile с телефона и заново установить программу из [Google Play](https://play.google.com/store/apps/details?id=org.karbo.karbon).
 
 ### 3) Если это не помогло, и вы уверены что вводите правильный пароль, скорее всего при закрытии программы произошел сбой записи файла.
 
