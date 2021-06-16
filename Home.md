@@ -15,6 +15,7 @@
 * [Где хранится блокчейн Карбо и как его перенести на другой диск](https://github.com/KarboDuck/karbo-wiki/wiki/Blockchain-location)
 * [Что такое "офлайн-транзакция" и как ее создать](https://github.com/KarboDuck/karbo-wiki/wiki/RAW-tx)
 * [Проблема с веб-кошельком wallet.karbo.org](https://github.com/KarboDuck/karbo-wiki/wiki/Web-wallet-problem)
+* [Майнинг в тестнете](https://github.com/KarboDuck/karbo-wiki/wiki/Testnet-Mining)
 
 # Мобильный кошелек
 * [Как переключить ноду в мобильном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Switch-node-in-mobile-wallet)
