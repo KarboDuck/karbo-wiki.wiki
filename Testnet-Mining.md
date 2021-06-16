@@ -8,6 +8,7 @@
 
 3. На вкладке Mining нажмите Start Mining.
 
+
 ![image](https://user-images.githubusercontent.com/53382906/122230102-005cef80-cec2-11eb-9512-971b2d8f0202.png)
 
 
