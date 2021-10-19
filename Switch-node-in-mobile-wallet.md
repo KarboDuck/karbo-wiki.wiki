@@ -14,4 +14,4 @@
 
 3. Закройте кошелек (пункт меню `close`) и откройте его заново, чтобы подключиться к новому серверу.
 
-![101024143-5ef0fa80-357c-11eb-82c0-2e4b5cbd71ce](https://user-images.githubusercontent.com/53382906/104110040-72f6ed00-52dc-11eb-8c86-96e8535aa2a3.jpg)
+![Screenshot_20211019-194339_Karbo](https://user-images.githubusercontent.com/53382906/137955575-e53a0520-08e3-472c-afda-3de48f00e1e4.jpg)
