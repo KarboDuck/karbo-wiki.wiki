@@ -6,7 +6,7 @@
 
  * karbo.xyz
  * free.rublin.org
- *  * 144.91.94.65
+ * 144.91.94.65
  * [Список других онлайн нод](https://explorer.karbo.io/#nodes)
 
 2. В поле `Node port` впишите - `32348`
