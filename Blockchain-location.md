@@ -20,7 +20,7 @@
 
 ### Windows
 
-В свойствах ярлыка добавляем параметр `--data-dir=c:\path\to\folder` как показано на скриншоте.
+В свойствах ярлыка добавляем параметр `--data-dir=c:\karbo\data` как показано на скриншоте.
 
 ![explorer_lfEfztoe0V](https://user-images.githubusercontent.com/53382906/108682984-af338500-74f9-11eb-89b2-5faa596799bb.png)
 
