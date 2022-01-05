@@ -22,6 +22,8 @@
 
 В свойствах ярлыка добавляем параметр `--data-dir=c:\karbo\data` как показано на скриншоте.
 
+Пример полной строки (важны кавычки) `"C:\Program Files\Karbowanec\KarbowanecWallet.exe" --data-dir=с:\karbo\data`
+
 ![explorer_lfEfztoe0V](https://user-images.githubusercontent.com/53382906/108682984-af338500-74f9-11eb-89b2-5faa596799bb.png)
 
 ### Linux и Mac
