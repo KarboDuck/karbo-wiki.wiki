@@ -1,8 +1,11 @@
 Группы:
 
-* English: [karbo_en](t.me/karbo_en)
-* News: [news_karbo](t.me/news_karbo)
-* Mining: [t.me/karbo_mining](karbo_mining)
-* Trading: [karbo_trade](t.me/karbo_trade)
-* Flood: [karboflood](t.me/karboflood)
-* Ярмарок: [karboyarmarok](t.me/karboyarmarok)
+* [Основная группа в телеграме](t.me/karbowanec)
+* [Новости](t.me/news_karbo)
+* [Группа по майнингу](t.me/karbo_mining)
+* [Карбо и крипто трейдинг](t.me/karbo_trade)
+* [Флудилка (офтоп)](t.me/karboflood)
+* [Ярмарок](t.me/karboyarmarok)
+* [Мобильный кошелек Android](t.me/karbomobile)
+* [Програмерська курилка карбо ентузіастів](t.me/karbo_dev_lounge)
+* [English](t.me/karbo_en)
