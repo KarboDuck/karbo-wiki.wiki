@@ -1,13 +1,13 @@
 Группы:
-* [Основная группа в телеграме](t.me/karbowanec)
-* [Новости](t.me/news_karbo)
-* [Группа по майнингу](t.me/karbo_mining)
-* [Карбо и крипто трейдинг](t.me/karbo_trade)
-* [Флудилка (офтоп)](t.me/karboflood)
-* [Ярмарок](t.me/karboyarmarok)
-* [Мобильный кошелек Android](t.me/karbomobile)
-* [Програмерська курилка карбо ентузіастів](t.me/karbo_dev_lounge)
-* [English](t.me/karbo_en)
+* [Основная группа в телеграме](https://t.me/karbowanec)
+* [Новости](https://t.me/news_karbo)
+* [Группа по майнингу](https://t.me/karbo_mining)
+* [Карбо и крипто трейдинг](https://t.me/karbo_trade)
+* [Флудилка (офтоп)](https://t.me/karboflood)
+* [Ярмарок](https://t.me/karboyarmarok)
+* [Мобильный кошелек Android](https://t.me/karbomobile)
+* [Програмерська курилка карбо ентузіастів](https://t.me/karbo_dev_lounge)
+* [English](https://t.me/karbo_en)
 
 Где скачать кошелек:
 * [Кошелек для ПК (рекомендованный)](https://github.com/seredat/karbowanecwallet/releases)
