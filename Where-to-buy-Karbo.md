@@ -21,3 +21,4 @@
 ## Биржи (USDT, USDC)
 * [xeggex.com](https://xeggex.com/asset/KRB)
 * [occe.io](https://www.occe.io/exchange/krb_usdt)
+* [richamster.com](https://richamster.com/trade/KRB_USDT/)
