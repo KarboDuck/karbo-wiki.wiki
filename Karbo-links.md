@@ -16,6 +16,7 @@
 * [Браузерный кошелек (можно использовать в iOS)](https://wallet.karbo.org/)
 
 Ссылки:
+* [Где купить карбо?](https://github.com/KarboDuck/karbo-wiki/wiki/Where-to-buy-Karbo)
 * [Таблица с хешрейтами процессоров](https://docs.google.com/spreadsheets/d/1y81tgoRAbYXpgstHYsGj01EtixPJofXBgf4W5MWxPQo/edit#gid=339096126)
 * [Калькулятор майнинга](https://docs.google.com/spreadsheets/d/1y81tgoRAbYXpgstHYsGj01EtixPJofXBgf4W5MWxPQo/edit#gid=92086284)
 * [Инструкция по майнингу (En)](https://docs.karbo.org/#/mining)
