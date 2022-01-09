@@ -11,14 +11,18 @@
 ## Биржи (за гривну)
 Необходима регистрация, но во многих случаях это более предпочтительный способ покупки. Для новичков проще всего заходить через гривну на:
 
-* [richamster.com/trade/KRB_UAH/](https://richamster.com/trade/KRB_UAH/)    (поддержка - [t.me/richamster_chat](https://t.me/richamster_chat))
-* [btc-trade.com.ua/stock/krb_uah](https://btc-trade.com.ua/stock/krb_uah)   (поддержка - зеленая кнопка "Помощь" на сайте)
-* [occe.io/exchange/krb_uah](https://www.occe.io/exchange/krb_uah)     (поддержка - [t.me/occeio](https://t.me/occeio))
-* [cryptex24.io/trade/KRB&UAHG](https://www.cryptex24.io/trade/KRB&UAHG)  (поддержка - [t.me/joinchat/Bz6oOFVb_kmYmRzgS7F8tw](https://t.me/joinchat/Bz6oOFVb_kmYmRzgS7F8tw))
+* [richamster.com](https://richamster.com/trade/KRB_UAH/)    (поддержка - [t.me/richamster_chat](https://t.me/richamster_chat))
+* [btc-trade.com.ua](https://btc-trade.com.ua/stock/krb_uah)   (поддержка - зеленая кнопка "Помощь" на сайте)
+* [occe.io/exchange](https://www.occe.io/exchange/krb_uah)     (поддержка - [t.me/occeio](https://t.me/occeio))
+* [cryptex24.io](https://www.cryptex24.io/trade/KRB&UAHG)  (поддержка - [t.me/joinchat/Bz6oOFVb_kmYmRzgS7F8tw](https://t.me/joinchat/Bz6oOFVb_kmYmRzgS7F8tw))
 
 ## Биржи (за биткоин):
-* [tradeogre.com/exchange/BTC-KRB](https://tradeogre.com/exchange/BTC-KRB)
-* [crex24.com/exchange/KRB-BTC](https://crex24.com/exchange/KRB-BTC)
-* [richamster.com/trade/KRB_BTC](https://richamster.com/trade/KRB_BTC)
-* [occe.io/exchange/krb_btc](https://www.occe.io/exchange/krb_btc)
-* [exchange-assets.com/ru/?market=krb_btc](https://exchange-assets.com/ru/?market=krb_btc)
+* [tradeogre.com](https://tradeogre.com/exchange/BTC-KRB)
+* [crex24.com](https://crex24.com/exchange/KRB-BTC)
+* [richamster.com](https://richamster.com/trade/KRB_BTC)
+* [occe.io](https://www.occe.io/exchange/krb_btc)
+* [exchange-assets.com](https://exchange-assets.com/ru/?market=krb_btc)
+
+## Биржи (USDT, USDC)
+* [xeggex.com](https://xeggex.com/asset/KRB)
+* [occe.io](https://www.occe.io/exchange/krb_usdt)
