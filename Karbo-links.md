@@ -18,4 +18,9 @@
 Ссылки:
 * [Таблица с хешрейтами процессоров](https://docs.google.com/spreadsheets/d/1y81tgoRAbYXpgstHYsGj01EtixPJofXBgf4W5MWxPQo/edit#gid=339096126)
 * [Калькулятор майнинга](https://docs.google.com/spreadsheets/d/1y81tgoRAbYXpgstHYsGj01EtixPJofXBgf4W5MWxPQo/edit#gid=92086284)
+* [Карбо фото](https://drive.google.com/drive/u/0/folders/18TH0b5rmYzRU6RE-mZWnkiut1-NwVIGr)
+
+Сообщить об ошибке:
+* [В графическом кошельке для ПК](https://github.com/seredat/karbowanecwallet/issues)
+* [В консольном кошельке](https://github.com/seredat/karbowanec/issues)
 
