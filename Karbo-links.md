@@ -24,6 +24,7 @@
 * [Карбо фото](https://drive.google.com/drive/u/0/folders/18TH0b5rmYzRU6RE-mZWnkiut1-NwVIGr)
 
 Полезные сайты:
+* [Официальный сайт - karbo.org](https://karbo.org/)
 * [Поповнити мобільний телефон за Karbo](https://karbo.top)
 * [Платіжний шлюз Карбованця](https://karbo.club/)
 
