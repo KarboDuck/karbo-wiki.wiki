@@ -7,20 +7,20 @@
 # Кошелек
 
 * [Как понять что синхронизация кошелька завершена](https://github.com/KarboDuck/karbo-wiki/wiki/Full-sync-check)
-* [Как подключиться к удаленной ноде в десктопном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Connect-to-remote-node)
+* [Подключиться к удаленной ноде в десктопном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Connect-to-remote-node)
 * [Ложное срабатывание антивируса](https://github.com/KarboDuck/karbo-wiki/wiki/Antivirus-blocking-karbo-wallet)
-* [Как создать резервную копию кошелька](https://github.com/KarboDuck/karbo-wiki/wiki/Wallet-Backup)
-* [Как восстановить кошелек Карбо](https://github.com/KarboDuck/karbo-wiki/wiki/Restore-Karbo-Wallet)
-* [Как убрать пароль с кошелька](https://github.com/KarboDuck/karbo-wiki/wiki/Remove-password-from-wallet)
+* [Создать резервную копию кошелька](https://github.com/KarboDuck/karbo-wiki/wiki/Wallet-Backup)
+* [Восстановить кошелек Карбо](https://github.com/KarboDuck/karbo-wiki/wiki/Restore-Karbo-Wallet)
+* [Убрать пароль с кошелька](https://github.com/KarboDuck/karbo-wiki/wiki/Remove-password-from-wallet)
 * [Где хранится блокчейн Карбо и как его перенести на другой диск](https://github.com/KarboDuck/karbo-wiki/wiki/Blockchain-location)
-* [Что такое "офлайн-транзакция" и как ее создать](https://github.com/KarboDuck/karbo-wiki/wiki/RAW-tx)
+* ["Офлайн-транзакция" и как ее создать](https://github.com/KarboDuck/karbo-wiki/wiki/RAW-tx)
 * [Проблема с веб-кошельком wallet.karbo.org](https://github.com/KarboDuck/karbo-wiki/wiki/Web-wallet-problem)
 * [Майнинг в тестнете](https://github.com/KarboDuck/karbo-wiki/wiki/Testnet-Mining)
 
 # Мобильный кошелек
-* [Как переключить ноду в мобильном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Switch-node-in-mobile-wallet)
+* [Переключить ноду в мобильном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Switch-node-in-mobile-wallet)
 * [Мобильный кошелек говорит что введен неправильный пароль](https://github.com/KarboDuck/karbo-wiki/wiki/Mobile-wallet-restore)
-* [Как перенести кошелек на мобильный телефон](https://github.com/KarboDuck/karbo-wiki/wiki/Move-wallet-to-mobile)
+* [Перенести кошелек на мобильный телефон](https://github.com/KarboDuck/karbo-wiki/wiki/Move-wallet-to-mobile)
 
 # Биржа
 * [Где купить Карбо?](https://github.com/KarboDuck/karbo-wiki/wiki/Where-to-buy-Karbo)
