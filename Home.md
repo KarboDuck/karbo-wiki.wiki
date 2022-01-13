@@ -16,7 +16,6 @@
 * [Несмешиваемые монеты](https://github.com/KarboDuck/karbo-wiki/wiki/Unmixable-coins)
 * ["Офлайн-транзакция" и как ее создать](https://github.com/KarboDuck/karbo-wiki/wiki/RAW-tx)
 * [Проблема с веб-кошельком wallet.karbo.org](https://github.com/KarboDuck/karbo-wiki/wiki/Web-wallet-problem)
-* [Майнинг в тестнете](https://github.com/KarboDuck/karbo-wiki/wiki/Testnet-Mining)
 
 # Мобильный кошелек
 * [Переключить ноду в мобильном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Switch-node-in-mobile-wallet)
