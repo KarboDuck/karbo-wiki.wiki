@@ -1,10 +1,10 @@
-# Общее
+### Общее
 
 * [Фундаментальное отличие между прозрачным Биткоином и анонимным Карбованцем](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-vs-transparent-blockchain)
 * [Карбо для новичков](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-for-begginers-(ELI5))
 * [Манифест Карбо(ванца)](https://pastebin.com/QnbmUkVf)
 
-# Кошелек
+### Кошелек
 
 * [Как понять что синхронизация кошелька завершена](https://github.com/KarboDuck/karbo-wiki/wiki/Full-sync-check)
 * [Подключиться к удаленной ноде в десктопном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Connect-to-remote-node)
@@ -17,12 +17,12 @@
 * ["Офлайн-транзакция" и как ее создать](https://github.com/KarboDuck/karbo-wiki/wiki/RAW-tx)
 * [Проблема с веб-кошельком wallet.karbo.org](https://github.com/KarboDuck/karbo-wiki/wiki/Web-wallet-problem)
 
-# Мобильный кошелек
+### Мобильный кошелек
 * [Переключить ноду в мобильном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Switch-node-in-mobile-wallet)
 * [Мобильный кошелек говорит что введен неправильный пароль](https://github.com/KarboDuck/karbo-wiki/wiki/Mobile-wallet-restore)
 * [Перенести кошелек на мобильный телефон](https://github.com/KarboDuck/karbo-wiki/wiki/Move-wallet-to-mobile)
 
-# Биржа
+### Биржа
 * [Где купить Карбо?](https://github.com/KarboDuck/karbo-wiki/wiki/Where-to-buy-Karbo)
 * [Узнать статус транзакции Карбо на бирже](https://github.com/KarboDuck/karbo-wiki/wiki/Check-deposit-on-exchange)
 * [Что такое Payment ID](https://github.com/KarboDuck/karbo-wiki/wiki/Payment-ID)
