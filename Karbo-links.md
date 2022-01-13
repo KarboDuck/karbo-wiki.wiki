@@ -1,4 +1,4 @@
-Группы:
+### Группы:
 * [Основная группа в телеграме](https://t.me/karbowanec)
 * [Новости](https://t.me/news_karbo)
 * [Группа по майнингу](https://t.me/karbo_mining)
@@ -9,13 +9,13 @@
 * [Програмерська курилка карбо ентузіастів](https://t.me/karbo_dev_lounge)
 * [English](https://t.me/karbo_en)
 
-Где скачать кошелек:
+### Где скачать кошелек:
 * [Кошелек для ПК (рекомендованный)](https://github.com/seredat/karbowanecwallet/releases)
 * [Консольный кошелек](https://github.com/seredat/karbowanec/releases)
 * [Мобильный кошелек (Android)](https://play.google.com/store/apps/details?id=org.karbo.karbon)
 * [Браузерный кошелек (можно использовать в iOS)](https://wallet.karbo.org/)
 
-Полезные ссылки:
+### Полезные ссылки:
 * [Где купить карбо?](https://github.com/KarboDuck/karbo-wiki/wiki/Where-to-buy-Karbo)
 * [Таблица с хешрейтами процессоров](https://docs.google.com/spreadsheets/d/1y81tgoRAbYXpgstHYsGj01EtixPJofXBgf4W5MWxPQo/edit#gid=339096126)
 * [Калькулятор майнинга](https://docs.google.com/spreadsheets/d/1y81tgoRAbYXpgstHYsGj01EtixPJofXBgf4W5MWxPQo/edit#gid=92086284)
@@ -23,12 +23,12 @@
 * [Статья по майнингу, с описанием алгоритма и инструкцией](https://mezha.media/2022/01/05/yak-vydobuvaty-karbovanets-na-novomu-alhorytmi-ta-popovnyty-nym-telefon/)
 * [Карбо фото](https://drive.google.com/drive/u/0/folders/18TH0b5rmYzRU6RE-mZWnkiut1-NwVIGr)
 
-Полезные сайты:
+### Полезные сайты:
 * [Официальный сайт - karbo.org](https://karbo.org/)
 * [Поповнити мобільний телефон за Karbo](https://karbo.top)
 * [Платіжний шлюз Карбованця](https://karbo.club/)
 
-Сообщить об ошибке:
+### Сообщить об ошибке:
 * [В графическом кошельке для ПК](https://github.com/seredat/karbowanecwallet/issues)
 * [В консольном кошельке](https://github.com/seredat/karbowanec/issues)
 
