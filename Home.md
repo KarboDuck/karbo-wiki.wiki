@@ -1,5 +1,5 @@
 ### Общее
-
+* [Карбо для “чайников” или пособие для начинающих карбоводов](https://telegra.ph/karbo4dummies-part-I-03-25)
 * [Фундаментальное отличие между прозрачным Биткоином и анонимным Карбованцем](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-vs-transparent-blockchain)
 * [Карбо для новичков](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-for-begginers-(ELI5))
 * [Манифест Карбо(ванца)](https://pastebin.com/QnbmUkVf)
