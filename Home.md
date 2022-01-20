@@ -15,6 +15,7 @@
 * [Где хранится блокчейн Карбо и как его перенести на другой диск](https://github.com/KarboDuck/karbo-wiki/wiki/Blockchain-location)
 * [Несмешиваемые монеты](https://github.com/KarboDuck/karbo-wiki/wiki/Unmixable-coins)
 * ["Офлайн-транзакция" и как ее создать](https://github.com/KarboDuck/karbo-wiki/wiki/RAW-tx)
+* [Невозможно запустить кошелек - кошелек Карбованца уже запущен](https://github.com/KarboDuck/karbo-wiki/wiki/Wallet-already-launched-error)
 * [Проблема с веб-кошельком wallet.karbo.org](https://github.com/KarboDuck/karbo-wiki/wiki/Web-wallet-problem)
 
 ### Мобильный кошелек
