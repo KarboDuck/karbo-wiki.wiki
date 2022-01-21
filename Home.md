@@ -16,6 +16,7 @@
 * [Несмешиваемые монеты](https://github.com/KarboDuck/karbo-wiki/wiki/Unmixable-coins)
 * ["Офлайн-транзакция" и как ее создать](https://github.com/KarboDuck/karbo-wiki/wiki/RAW-tx)
 * [Невозможно запустить кошелек - кошелек Карбованца уже запущен](https://github.com/KarboDuck/karbo-wiki/wiki/Wallet-already-launched-error)
+* [Как открыть лог файл кошелька Карбо](https://github.com/KarboDuck/karbo-wiki/wiki/Open-log)
 * [Проблема с веб-кошельком wallet.karbo.org](https://github.com/KarboDuck/karbo-wiki/wiki/Web-wallet-problem)
 
 ### Мобильный кошелек
