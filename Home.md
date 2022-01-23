@@ -5,7 +5,7 @@
 * [Манифест Карбо(ванца)](https://pastebin.com/QnbmUkVf)
 
 ### Кошелек
-
+* [Блок был получен несколько часов назад](https://github.com/KarboDuck/karbo-wiki/wiki/Blockchain-rollback-or-resync)
 * [Как понять что синхронизация кошелька завершена](https://github.com/KarboDuck/karbo-wiki/wiki/Full-sync-check)
 * [Подключиться к удаленной ноде в десктопном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Connect-to-remote-node)
 * [Ложное срабатывание антивируса](https://github.com/KarboDuck/karbo-wiki/wiki/Antivirus-blocking-karbo-wallet)
