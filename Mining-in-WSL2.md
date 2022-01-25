@@ -10,8 +10,8 @@
 4. В командной строке вводите по очереди команды:
 ![WindowsTerminal_INv7AnMO9Z](https://user-images.githubusercontent.com/53382906/150997793-a50a33f7-f260-4963-a07e-e3d45dccf0a6.png)
 * `cd` переход в домашнюю директорию
-* mkdir karbo создаем папку karbo
-* cd karbo переходим в папку karbo
+* `mkdir karbo` создаем папку karbo
+* `cd karbo` переходим в папку karbo
 * `wget ссылка` [здесь](https://github.com/seredat/karbowanec/releases) копируем линк на файл для Ubuntu 20.04 и подставляем его в команду вместо надписи `ссылка`. Смотрите скриншот, там видно как должна выглядеть прямая ссылка на файл
 
 
