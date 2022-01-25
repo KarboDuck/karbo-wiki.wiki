@@ -25,6 +25,9 @@
 * [Мобильный кошелек говорит что введен неправильный пароль](https://github.com/KarboDuck/karbo-wiki/wiki/Mobile-wallet-restore)
 * [Перенести кошелек на мобильный телефон](https://github.com/KarboDuck/karbo-wiki/wiki/Move-wallet-to-mobile)
 
+### Майнинг
+* [Майнинг в WSL2 (на 20%+ быстрее чем в Windows)](https://github.com/KarboDuck/karbo-wiki/wiki/Mining-in-WSL2)
+
 ### Биржа
 * [Где купить Карбо?](https://github.com/KarboDuck/karbo-wiki/wiki/Where-to-buy-Karbo)
 * [Узнать статус транзакции Карбо на бирже](https://github.com/KarboDuck/karbo-wiki/wiki/Check-deposit-on-exchange)
