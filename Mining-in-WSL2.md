@@ -24,3 +24,5 @@
 ![WindowsTerminal_klWb8L6tvP](https://user-images.githubusercontent.com/53382906/150998174-67879e51-0f0b-4953-93e9-336fa661c13a.png)
 
 Полная синхронизация происходит только при первом запуске.
+
+Чтобы в будущем запустить майнер, достаточно запустить wsl (смотрите пункт 2), а потом выполнить команду `~/karbo/karbowanecd --mining-spend-key 1a0b4a1b42d234ddd57dadd34baa7b6e7d34d8be6a795bee0ab2215e7b3201b7 --mining-view-key bce354c4c6b5035b946e60acb116dbd038c2c2f3cb005a79c4dbe1af430e597a --mining-threads 2 --print-hashrate` со своими ключами.
