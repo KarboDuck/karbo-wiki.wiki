@@ -34,7 +34,7 @@
 ### Боты
 * [Tip Bot](https://t.me/karbo_tipun_bot)
 * [krb_info_bot](https://t.me/krb_info_bot) (курс Карбо)
-* [karbo_node_bot](https://t.me/karbo_node_bot) (мониторинг своей ноды на работоспособность, оповещение о выходе новых версий)
+* [karbo_node_bot](https://t.me/karbo_node_bot) (мониторинг ноды на работоспособность, оповещение о выходе новых версий)
 
 ### Сообщить об ошибке:
 * [В графическом кошельке для ПК](https://github.com/seredat/karbowanecwallet/issues)
