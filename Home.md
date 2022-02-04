@@ -18,6 +18,7 @@
 * [Невозможно запустить кошелек - кошелек Карбованца уже запущен](https://github.com/KarboDuck/karbo-wiki/wiki/Wallet-already-launched-error)
 * [Как открыть лог файл кошелька Карбо](https://github.com/KarboDuck/karbo-wiki/wiki/Open-log)
 * [Как быстро открыть папку с блокчейном в Windows](https://github.com/KarboDuck/karbo-wiki/wiki/Open-Blockchain-Folder)
+* [Почему блокчейн долго загружается?](https://github.com/KarboDuck/karbo-wiki/wiki/Blockchain-download-speed)
 * [Проблема с веб-кошельком wallet.karbo.org](https://github.com/KarboDuck/karbo-wiki/wiki/Web-wallet-problem)
 
 ### Мобильный кошелек
