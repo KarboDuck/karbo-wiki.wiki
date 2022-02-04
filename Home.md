@@ -5,20 +5,20 @@
 * [Манифест Карбо(ванца)](https://pastebin.com/QnbmUkVf)
 
 ### Кошелек
-* [Блок был получен несколько часов назад](https://github.com/KarboDuck/karbo-wiki/wiki/Blockchain-rollback-or-resync)
-* [Как понять что синхронизация кошелька завершена](https://github.com/KarboDuck/karbo-wiki/wiki/Full-sync-check)
-* [Подключиться к удаленной ноде в десктопном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Connect-to-remote-node)
-* [Ложное срабатывание антивируса](https://github.com/KarboDuck/karbo-wiki/wiki/Antivirus-blocking-karbo-wallet)
 * [Создать резервную копию кошелька](https://github.com/KarboDuck/karbo-wiki/wiki/Wallet-Backup)
 * [Восстановить кошелек Карбо](https://github.com/KarboDuck/karbo-wiki/wiki/Restore-Karbo-Wallet)
 * [Убрать пароль с кошелька](https://github.com/KarboDuck/karbo-wiki/wiki/Remove-password-from-wallet)
-* [Где хранится блокчейн Карбо и как его перенести на другой диск](https://github.com/KarboDuck/karbo-wiki/wiki/Blockchain-location)
-* [Несмешиваемые монеты](https://github.com/KarboDuck/karbo-wiki/wiki/Unmixable-coins)
-* ["Офлайн-транзакция" и как ее создать](https://github.com/KarboDuck/karbo-wiki/wiki/RAW-tx)
+* [Подключиться к удаленной ноде в десктопном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Connect-to-remote-node)
+* [Блок был получен несколько часов назад](https://github.com/KarboDuck/karbo-wiki/wiki/Blockchain-rollback-or-resync)
+* [Как понять что синхронизация кошелька завершена](https://github.com/KarboDuck/karbo-wiki/wiki/Full-sync-check)
 * [Невозможно запустить кошелек - кошелек Карбованца уже запущен](https://github.com/KarboDuck/karbo-wiki/wiki/Wallet-already-launched-error)
-* [Как открыть лог файл кошелька Карбо](https://github.com/KarboDuck/karbo-wiki/wiki/Open-log)
+* [Где хранится блокчейн Карбо и как его перенести на другой диск](https://github.com/KarboDuck/karbo-wiki/wiki/Blockchain-location)
 * [Как быстро открыть папку с блокчейном в Windows](https://github.com/KarboDuck/karbo-wiki/wiki/Open-Blockchain-Folder)
+* [Как открыть лог файл кошелька Карбо](https://github.com/KarboDuck/karbo-wiki/wiki/Open-log)
+* ["Офлайн-транзакция" и как ее создать](https://github.com/KarboDuck/karbo-wiki/wiki/RAW-tx)
+* [Несмешиваемые монеты](https://github.com/KarboDuck/karbo-wiki/wiki/Unmixable-coins)
 * [Почему блокчейн долго загружается?](https://github.com/KarboDuck/karbo-wiki/wiki/Blockchain-download-speed)
+* [Ложное срабатывание антивируса](https://github.com/KarboDuck/karbo-wiki/wiki/Antivirus-blocking-karbo-wallet)
 * [Проблема с веб-кошельком wallet.karbo.org](https://github.com/KarboDuck/karbo-wiki/wiki/Web-wallet-problem)
 
 ### Мобильный кошелек
