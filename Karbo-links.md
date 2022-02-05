@@ -19,6 +19,7 @@
 * [Карбо Wiki](https://github.com/KarboDuck/karbo-wiki/wiki)
 * [Карбо для “чайников” или пособие для начинающих карбоводов](https://telegra.ph/karbo4dummies-part-I-03-25)
 * [Где купить карбо?](https://github.com/KarboDuck/karbo-wiki/wiki/Where-to-buy-Karbo)
+* [Как сгенерировать красивый адрес](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-address-generator)
 * [Таблица с хешрейтами процессоров](https://docs.google.com/spreadsheets/d/1y81tgoRAbYXpgstHYsGj01EtixPJofXBgf4W5MWxPQo/edit#gid=339096126)
 * [Инструкция по майнингу (En)](https://docs.karbo.org/#/mining)
 * [Статья по майнингу, с описанием алгоритма и инструкцией](https://mezha.media/2022/01/05/yak-vydobuvaty-karbovanets-na-novomu-alhorytmi-ta-popovnyty-nym-telefon/)
