@@ -6,6 +6,7 @@
 * [Полезные ссылки](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-links)
 
 ### Кошелек
+* [Как сгенерировать красивый адрес](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-address-generator)
 * [Создать резервную копию кошелька](https://github.com/KarboDuck/karbo-wiki/wiki/Wallet-Backup)
 * [Восстановить кошелек Карбо](https://github.com/KarboDuck/karbo-wiki/wiki/Restore-Karbo-Wallet)
 * [Убрать пароль с кошелька](https://github.com/KarboDuck/karbo-wiki/wiki/Remove-password-from-wallet)
