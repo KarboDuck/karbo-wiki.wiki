@@ -41,6 +41,7 @@
 ### Полезные сайты:
 * [Официальный сайт - karbo.org](https://karbo.org/)
 * [Официальный твиттер @krbcoin](https://twitter.com/krbcoin)
+* [Официальный проводник](https://explorer.karbo.io)
 * [Поповнити мобільний телефон за Karbo](https://karbo.top)
 * [Платіжний шлюз Карбованця](https://karbo.club/)
 
