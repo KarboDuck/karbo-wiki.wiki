@@ -9,22 +9,29 @@
 * [Програмерська курилка карбо ентузіастів](https://t.me/karbo_dev_lounge)
 * [English](https://t.me/karbo_en)
 
+### Полезные ссылки:
+* [Фундаментальное отличие между прозрачным Биткоином и анонимным Карбованцем](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-vs-transparent-blockchain)
+* [Карбо для “чайников” или пособие для начинающих карбоводов](https://telegra.ph/karbo4dummies-part-I-03-25)
+* [Карбо для новичков](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-for-begginers-(ELI5))
+* [Манифест Карбо(ванца)](https://pastebin.com/QnbmUkVf)
+* [Как Карбо противостоит атакам 51%](https://medium.com/@karbo.org/prevent-transaction-cancellation-in-51-attack-79ba03d191f0)
+* [Таблица с хешрейтами процессоров](https://docs.google.com/spreadsheets/d/1y81tgoRAbYXpgstHYsGj01EtixPJofXBgf4W5MWxPQo/edit#gid=339096126)
+* [Инструкция по майнингу в консольном кошельке (En)](https://docs.karbo.org/#/mining)
+* [Статья по майнингу, с описанием алгоритма и инструкцией](https://mezha.media/2022/01/05/yak-vydobuvaty-karbovanets-na-novomu-alhorytmi-ta-popovnyty-nym-telefon/)
+* [How to setup Karbo node [Linux VPS]](https://github.com/seredat/karbowanec/wiki/How-to-setup-KARBO-masternode)
+* [Bootstrap](https://bootstrap.karbo.io/)
+* [Карбо фото](https://drive.google.com/drive/u/0/folders/18TH0b5rmYzRU6RE-mZWnkiut1-NwVIGr)
+
 ### Где скачать кошелек:
 * [Кошелек для ПК (рекомендованный)](https://github.com/seredat/karbowanecwallet/releases)
 * [Консольный кошелек](https://github.com/seredat/karbowanec/releases)
 * [Мобильный кошелек (Android)](https://play.google.com/store/apps/details?id=org.karbo.karbon)
 * [Браузерный кошелек (можно использовать в iOS)](https://wallet.karbo.org/)
 
-### Полезные ссылки:
-* [Карбо для “чайников” или пособие для начинающих карбоводов](https://telegra.ph/karbo4dummies-part-I-03-25)
-* [Где купить карбо?](https://github.com/KarboDuck/karbo-wiki/wiki/Where-to-buy-Karbo)
-* [Как сгенерировать красивый адрес](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-address-generator)
-* [Таблица с хешрейтами процессоров](https://docs.google.com/spreadsheets/d/1y81tgoRAbYXpgstHYsGj01EtixPJofXBgf4W5MWxPQo/edit#gid=339096126)
-* [Инструкция по майнингу (En)](https://docs.karbo.org/#/mining)
-* [Статья по майнингу, с описанием алгоритма и инструкцией](https://mezha.media/2022/01/05/yak-vydobuvaty-karbovanets-na-novomu-alhorytmi-ta-popovnyty-nym-telefon/)
-* [How to setup Karbo node [Linux VPS]](https://github.com/seredat/karbowanec/wiki/How-to-setup-KARBO-masternode)
-* [Bootstrap](https://bootstrap.karbo.io/)
-* [Карбо фото](https://drive.google.com/drive/u/0/folders/18TH0b5rmYzRU6RE-mZWnkiut1-NwVIGr)
+### Биржа
+* [Где купить Карбо?](https://github.com/KarboDuck/karbo-wiki/wiki/Where-to-buy-Karbo)
+* [Узнать статус транзакции Карбо на бирже](https://github.com/KarboDuck/karbo-wiki/wiki/Check-deposit-on-exchange)
+* [Что такое Payment ID](https://github.com/KarboDuck/karbo-wiki/wiki/Payment-ID)
 
 ### Полезные сайты:
 * [Официальный сайт - karbo.org](https://karbo.org/)
@@ -40,13 +47,7 @@
 * [В графическом кошельке для ПК](https://github.com/seredat/karbowanecwallet/issues)
 * [В консольном кошельке](https://github.com/seredat/karbowanec/issues)
 
-### Общее
-* [Карбо для “чайников” или пособие для начинающих карбоводов](https://telegra.ph/karbo4dummies-part-I-03-25)
-* [Фундаментальное отличие между прозрачным Биткоином и анонимным Карбованцем](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-vs-transparent-blockchain)
-* [Карбо для новичков](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-for-begginers-(ELI5))
-* [Манифест Карбо(ванца)](https://pastebin.com/QnbmUkVf)
-* [Как Карбо противостоит атакам 51%](https://medium.com/@karbo.org/prevent-transaction-cancellation-in-51-attack-79ba03d191f0)
-* [Полезные ссылки](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-links)
+
 
 ### Кошелек
 * [Как сгенерировать красивый адрес](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-address-generator)
@@ -75,7 +76,3 @@
 * [Майнинг в WSL2 (на 20%+ быстрее чем в Windows)](https://github.com/KarboDuck/karbo-wiki/wiki/Mining-in-WSL2)
 * [Запускаем майнер Karbo на Android](https://telegra.ph/Zapuskaem-majner-Karbo-na-Android-01-15)
 
-### Биржа
-* [Где купить Карбо?](https://github.com/KarboDuck/karbo-wiki/wiki/Where-to-buy-Karbo)
-* [Узнать статус транзакции Карбо на бирже](https://github.com/KarboDuck/karbo-wiki/wiki/Check-deposit-on-exchange)
-* [Что такое Payment ID](https://github.com/KarboDuck/karbo-wiki/wiki/Payment-ID)
