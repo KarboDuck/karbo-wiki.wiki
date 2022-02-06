@@ -3,6 +3,7 @@
 * [Фундаментальное отличие между прозрачным Биткоином и анонимным Карбованцем](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-vs-transparent-blockchain)
 * [Карбо для новичков](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-for-begginers-(ELI5))
 * [Манифест Карбо(ванца)](https://pastebin.com/QnbmUkVf)
+* [Как Карбо противостоит атакам 51%](https://medium.com/@karbo.org/prevent-transaction-cancellation-in-51-attack-79ba03d191f0)
 * [Полезные ссылки](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-links)
 
 ### Кошелек
