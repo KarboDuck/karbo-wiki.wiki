@@ -73,6 +73,7 @@
 
 ### Майнинг
 * [Майнинг в WSL2 (на 20%+ быстрее чем в Windows)](https://github.com/KarboDuck/karbo-wiki/wiki/Mining-in-WSL2)
+* [Запускаем майнер Karbo на Android](https://telegra.ph/Zapuskaem-majner-Karbo-na-Android-01-15)
 
 ### Биржа
 * [Где купить Карбо?](https://github.com/KarboDuck/karbo-wiki/wiki/Where-to-buy-Karbo)
