@@ -10,12 +10,12 @@
 * [English](https://t.me/karbo_en)
 
 ### Полезные ссылки:
+* [Карбованець – історія першої української криптовалюти](https://mezha.media/articles/karbovanets-istoriia/)
 * [Фундаментальное отличие между прозрачным Биткоином и анонимным Карбованцем](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-vs-transparent-blockchain)
 * [Карбо для “чайников” или пособие для начинающих карбоводов](https://telegra.ph/karbo4dummies-part-I-03-25)
 * [Карбо для новичков](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-for-begginers-(ELI5))
 * [Манифест Карбо(ванца)](https://pastebin.com/QnbmUkVf)
 * [Как Карбо противостоит атакам 51%](https://medium.com/@karbo.org/prevent-transaction-cancellation-in-51-attack-79ba03d191f0)
-* [Статья по майнингу, с описанием алгоритма и инструкцией](https://mezha.media/2022/01/05/yak-vydobuvaty-karbovanets-na-novomu-alhorytmi-ta-popovnyty-nym-telefon/)
 * [How to setup Karbo node [Linux VPS]](https://github.com/seredat/karbowanec/wiki/How-to-setup-KARBO-masternode)
 * [Bootstrap](https://bootstrap.karbo.io/)
 * [Карбо фото](https://drive.google.com/drive/u/0/folders/18TH0b5rmYzRU6RE-mZWnkiut1-NwVIGr)
@@ -32,10 +32,11 @@
 * [Что такое Payment ID](https://github.com/KarboDuck/karbo-wiki/wiki/Payment-ID)
 
 ### Майнинг:
+* [Статья по майнингу, с описанием алгоритма и инструкцией](https://mezha.media/2022/01/05/yak-vydobuvaty-karbovanets-na-novomu-alhorytmi-ta-popovnyty-nym-telefon/)
+* [Инструкция по майнингу в консольном кошельке (En)](https://docs.karbo.org/#/mining)
 * [Майнинг в WSL2 (на 20%+ быстрее чем в Windows)](https://github.com/KarboDuck/karbo-wiki/wiki/Mining-in-WSL2)
 * [Запускаем майнер Karbo на Android](https://telegra.ph/Zapuskaem-majner-Karbo-na-Android-01-15)
 * [Таблица с хешрейтами процессоров](https://docs.google.com/spreadsheets/d/1y81tgoRAbYXpgstHYsGj01EtixPJofXBgf4W5MWxPQo/edit#gid=339096126)
-* [Инструкция по майнингу в консольном кошельке (En)](https://docs.karbo.org/#/mining)
 
 ### Полезные сайты:
 * [Официальный сайт - karbo.org](https://karbo.org/)
