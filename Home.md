@@ -41,12 +41,6 @@
 * [krb_info_bot](https://t.me/krb_info_bot) (курс Карбо)
 * [karbo_node_bot](https://t.me/karbo_node_bot) (мониторинг ноды на работоспособность, оповещение о выходе новых версий)
 
-### Сообщить об ошибке:
-* [В графическом кошельке для ПК](https://github.com/seredat/karbowanecwallet/issues)
-* [В консольном кошельке](https://github.com/seredat/karbowanec/issues)
-
-
-
 ### Кошелек
 * [Как сгенерировать красивый адрес](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-address-generator)
 * [Создать резервную копию кошелька](https://github.com/KarboDuck/karbo-wiki/wiki/Wallet-Backup)
@@ -76,3 +70,6 @@
 * [Таблица с хешрейтами процессоров](https://docs.google.com/spreadsheets/d/1y81tgoRAbYXpgstHYsGj01EtixPJofXBgf4W5MWxPQo/edit#gid=339096126)
 * [Инструкция по майнингу в консольном кошельке (En)](https://docs.karbo.org/#/mining)
 
+### Сообщить об ошибке:
+* [В графическом кошельке для ПК](https://github.com/seredat/karbowanecwallet/issues)
+* [В консольном кошельке](https://github.com/seredat/karbowanec/issues)
