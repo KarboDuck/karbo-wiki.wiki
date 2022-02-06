@@ -32,7 +32,7 @@
 * [Что такое Payment ID](https://github.com/KarboDuck/karbo-wiki/wiki/Payment-ID)
 
 ### Майнинг:
-* [Статья по майнингу, с описанием алгоритма и инструкцией](https://mezha.media/2022/01/05/yak-vydobuvaty-karbovanets-na-novomu-alhorytmi-ta-popovnyty-nym-telefon/)
+* [Статья по майнингу, с описанием алгоритма и инструкцией по запуску майнера в графическом кошельке](https://mezha.media/2022/01/05/yak-vydobuvaty-karbovanets-na-novomu-alhorytmi-ta-popovnyty-nym-telefon/)
 * [Инструкция по майнингу в консольном кошельке (En)](https://docs.karbo.org/#/mining)
 * [Майнинг в WSL2 (на 20%+ быстрее чем в Windows)](https://github.com/KarboDuck/karbo-wiki/wiki/Mining-in-WSL2)
 * [Запускаем майнер Karbo на Android](https://telegra.ph/Zapuskaem-majner-Karbo-na-Android-01-15)
