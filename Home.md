@@ -31,6 +31,12 @@
 * [Узнать статус транзакции Карбо на бирже](https://github.com/KarboDuck/karbo-wiki/wiki/Check-deposit-on-exchange)
 * [Что такое Payment ID](https://github.com/KarboDuck/karbo-wiki/wiki/Payment-ID)
 
+### Майнинг:
+* [Майнинг в WSL2 (на 20%+ быстрее чем в Windows)](https://github.com/KarboDuck/karbo-wiki/wiki/Mining-in-WSL2)
+* [Запускаем майнер Karbo на Android](https://telegra.ph/Zapuskaem-majner-Karbo-na-Android-01-15)
+* [Таблица с хешрейтами процессоров](https://docs.google.com/spreadsheets/d/1y81tgoRAbYXpgstHYsGj01EtixPJofXBgf4W5MWxPQo/edit#gid=339096126)
+* [Инструкция по майнингу в консольном кошельке (En)](https://docs.karbo.org/#/mining)
+
 ### Полезные сайты:
 * [Официальный сайт - karbo.org](https://karbo.org/)
 * [Поповнити мобільний телефон за Karbo](https://karbo.top)
@@ -41,6 +47,7 @@
 * [krb_info_bot](https://t.me/krb_info_bot) (курс Карбо)
 * [karbo_node_bot](https://t.me/karbo_node_bot) (мониторинг ноды на работоспособность, оповещение о выходе новых версий)
 
+# Часто задаваемые вопросы
 ### Кошелек:
 * [Как сгенерировать красивый адрес](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-address-generator)
 * [Создать резервную копию кошелька](https://github.com/KarboDuck/karbo-wiki/wiki/Wallet-Backup)
@@ -63,12 +70,6 @@
 * [Переключить ноду в мобильном кошельке](https://github.com/KarboDuck/karbo-wiki/wiki/Switch-node-in-mobile-wallet)
 * [Мобильный кошелек говорит что введен неправильный пароль](https://github.com/KarboDuck/karbo-wiki/wiki/Mobile-wallet-restore)
 * [Перенести кошелек на мобильный телефон](https://github.com/KarboDuck/karbo-wiki/wiki/Move-wallet-to-mobile)
-
-### Майнинг:
-* [Майнинг в WSL2 (на 20%+ быстрее чем в Windows)](https://github.com/KarboDuck/karbo-wiki/wiki/Mining-in-WSL2)
-* [Запускаем майнер Karbo на Android](https://telegra.ph/Zapuskaem-majner-Karbo-na-Android-01-15)
-* [Таблица с хешрейтами процессоров](https://docs.google.com/spreadsheets/d/1y81tgoRAbYXpgstHYsGj01EtixPJofXBgf4W5MWxPQo/edit#gid=339096126)
-* [Инструкция по майнингу в консольном кошельке (En)](https://docs.karbo.org/#/mining)
 
 ### Сообщить об ошибке:
 * [В графическом кошельке для ПК](https://github.com/seredat/karbowanecwallet/issues)
