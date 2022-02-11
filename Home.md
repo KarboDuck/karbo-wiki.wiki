@@ -47,6 +47,7 @@
 
 ### Боты:
 * [Tip Bot](https://t.me/karbo_tipun_bot)
+* [Как пользоваться Tip ботом](https://github.com/KarboDuck/karbo-wiki/wiki/How-to-use-Karbo-Tip-Bot)
 * [krb_info_bot](https://t.me/krb_info_bot) (курс Карбо)
 * [karbo_node_bot](https://t.me/karbo_node_bot) (мониторинг ноды на работоспособность, оповещение о выходе новых версий)
 
