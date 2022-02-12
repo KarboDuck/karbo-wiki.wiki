@@ -17,8 +17,6 @@
 * [Манифест Карбо(ванца)](https://pastebin.com/QnbmUkVf)
 * [Как Карбо противостоит атакам 51%](https://medium.com/@karbo.org/prevent-transaction-cancellation-in-51-attack-79ba03d191f0)
 * [How to setup Karbo node [Linux VPS]](https://github.com/seredat/karbowanec/wiki/How-to-setup-KARBO-masternode)
-* [Bootstrap](https://bootstrap.karbo.io/)
-* [Карбо фото](https://drive.google.com/drive/u/0/folders/18TH0b5rmYzRU6RE-mZWnkiut1-NwVIGr)
 
 ### Где скачать кошелек:
 * [Кошелек для ПК (рекомендованный)](https://github.com/seredat/karbowanecwallet/releases)
@@ -44,6 +42,8 @@
 * [Официальный проводник](https://explorer.karbo.io)
 * [Поповнити мобільний телефон за Karbo](https://karbo.top)
 * [Платіжний шлюз Карбованця](https://karbo.club/)
+* [Bootstrap](https://bootstrap.karbo.io/)
+* [Карбо фото](https://drive.google.com/drive/u/0/folders/18TH0b5rmYzRU6RE-mZWnkiut1-NwVIGr)
 
 ### Боты:
 * [Tip Bot](https://t.me/karbo_tipun_bot)
