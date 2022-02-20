@@ -54,6 +54,7 @@
 # Часто задаваемые вопросы
 ### Кошелек:
 * [Как сгенерировать красивый адрес](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-address-generator)
+* [Как отправлять зашифрованные сообщения в транзакциях Карбо](https://github.com/KarboDuck/karbo-wiki/wiki/Encode-message-in-Karbo-tx)
 * [Создать резервную копию кошелька](https://github.com/KarboDuck/karbo-wiki/wiki/Wallet-Backup)
 * [Восстановить кошелек Карбо](https://github.com/KarboDuck/karbo-wiki/wiki/Restore-Karbo-Wallet)
 * [Убрать пароль с кошелька](https://github.com/KarboDuck/karbo-wiki/wiki/Remove-password-from-wallet)
