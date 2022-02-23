@@ -1,10 +1,12 @@
-Блокчейн Карбо хранится на ПК в таких папках:
+Блокчейн Карбо по умолчанию хранится на ПК в таких папках:
 
 ### Windows
 `C:\users\[имя пользователя]\AppData\Roaming\karbowanec`
 
+[Как быстро открыть папку в Windows](https://github.com/KarboDuck/karbo-wiki/wiki/Open-Blockchain-Folder).
+
 ### Linux
-`/home/[имя пользователя]/.karbowanec`
+`/home/[имя пользователя]/.karbowanec` 
 
 ### Mac
 `~/Library/Application support/karbowanec`
