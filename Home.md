@@ -1,5 +1,5 @@
 ### Группы:
-* [Основная группа в телеграме](https://t.me/karbowanec)
+* [Основная группа в телеграме](https://t.me/krb_karbo) ([Старая ссылка](https://t.me/karbowanec))
 * [Новости](https://t.me/news_karbo)
 * [Группа по майнингу](https://t.me/karbo_mining)
 * [Карбо и крипто трейдинг](https://t.me/karbo_trade)
