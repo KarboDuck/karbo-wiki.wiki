@@ -22,6 +22,8 @@ docker run --rm -it -v ~/.karbowanec:/root/.karbowanec karboduck/karbo-miner /ro
 docker run --rm -it -v ~/Library/Application\ support/karbowanec:/root/.karbowanec karboduck/karbo-miner /root/karbowanecd --mining-spend-key 1111 --mining-view-key 2222 --mining-threads 1 --log-hashrate
 ```
 
+На M1 майнер запускается, но работает приблизительно в 5-10 раз медленее чем нативный майнер. Связано с тем что для докера приходится использовать Ubuntu amd64, а не arm64. Ubunutu arm64 работалf бы быстрее, но для нее нет arm64 бинарников karbowanecd.
+
 ## Параметры
 
 Вам обязательно нужно поменять три параметра.
