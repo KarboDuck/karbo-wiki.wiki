@@ -7,19 +7,19 @@
 ## Запуск в Windows
 
 ```
-docker run --rm -it -v %AppData%\karbowanec:/root/.karbowanec karboduck/karbo-miner /home/karbowanecd --mining-spend-key 1111 --mining-view-key 2222 --mining-threads 1 --log-hashrate
+docker run --rm -it -v %AppData%\karbowanec:/root/.karbowanec karboduck/karbo-miner /root/karbowanecd --mining-spend-key 1111 --mining-view-key 2222 --mining-threads 1 --log-hashrate
 ```
 
 ## Запуск в Linux
 
 ```
-docker run --rm -it -v ~/.karbowanec:/root/.karbowanec karboduck/karbo-miner /home/karbowanecd --mining-spend-key 1111 --mining-view-key 2222 --mining-threads 1 --log-hashrate
+docker run --rm -it -v ~/.karbowanec:/root/.karbowanec karboduck/karbo-miner /root/karbowanecd --mining-spend-key 1111 --mining-view-key 2222 --mining-threads 1 --log-hashrate
 ```
 
 ## Запуск в Macos
 
 ```
-docker run --rm -it -v ~/Library/Application\ support/karbowanec:/root/.karbowanec karboduck/karbo-miner /home/karbowanecd --mining-spend-key 1111 --mining-view-key 2222 --mining-threads 1 --log-hashrate
+docker run --rm -it -v ~/Library/Application\ support/karbowanec:/root/.karbowanec karboduck/karbo-miner /root/karbowanecd --mining-spend-key 1111 --mining-view-key 2222 --mining-threads 1 --log-hashrate
 ```
 
 ## Параметры
@@ -30,4 +30,8 @@ docker run --rm -it -v ~/Library/Application\ support/karbowanec:/root/.karbowan
 
 `--mining-view-key 2222` замените `2222` на свой mining view key
 
+[Как получить ключи для майнинга](https://github.com/KarboDuck/karbo-wiki/wiki/How-to-get-keys-for-mining)
+
 `--mining-threads 1` вместо `1` укажите сколько потоков процессора вы хотите использовать для майнинга. Если у вас 8 потоков, и вы хотите использовать все 8, то укажите `--mining-threads 8`
+
+Чтобы упростить запуск, можно сохранить эту команду в .bat файл для Windows, или .sh файл для Linux и Mac.
