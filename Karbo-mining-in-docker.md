@@ -11,6 +11,10 @@
 
 Скачать и установить [Docker](https://docs.docker.com/get-docker/)
 
+В настройках Docker дать доступ ко всем ядрам.
+
+![Docker_Desktop_Iwz64stxsY](https://user-images.githubusercontent.com/53382906/166109185-be22499f-4800-45eb-95dc-1acce222b904.png)
+
 ## Запуск
 
 
