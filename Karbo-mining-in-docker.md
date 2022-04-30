@@ -1,6 +1,6 @@
 ###  **!!Альфа версия!!**
 
-## Преимущества
+# Преимущества
 * Запуск одной командой.
 * Обновлять майнер вручную не надо, при каждом запуске обновление происходит автоматически.
 * Скорость майнинга на 20+% выше чем в чистом Windows.
@@ -15,7 +15,7 @@
 
 ![image](https://user-images.githubusercontent.com/53382906/166112190-e4e9fce5-9eaf-48e4-884a-1b4bec9624dc.png)
 
-## Запуск
+# Запуск
 
 ```
 docker run -it --rm --pull always --name krbm -v krb:/krb karboduck/krbm mining-spend-key mining-view-key
@@ -24,7 +24,7 @@ docker run -it --rm --pull always --name krbm -v krb:/krb karboduck/krbm mining-
 
 [Как получить ключи для майнинга](https://github.com/KarboDuck/karbo-wiki/wiki/How-to-get-keys-for-mining)
 
-## Детали
+# Детали
 * По умолчанию докер-майнер использует все доступные потоки процессора. Если потоков 8, то будут использоваться все 8. Если надо использовать другое число, просто указывайте в конце кол-во. Например, 7 потоков. 
 
 ```
