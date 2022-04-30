@@ -18,7 +18,7 @@
 ## Запуск
 
 ```
-docker run -it --rm --pull always -v krb:/krb karboduck/krbm mining-spend-key mining-view-key
+docker run -it --rm --pull always --name krbm -v krb:/krb karboduck/krbm mining-spend-key mining-view-key
 ```
 [Как получить ключи для майнинга](https://github.com/KarboDuck/karbo-wiki/wiki/How-to-get-keys-for-mining)
 
@@ -26,7 +26,7 @@ docker run -it --rm --pull always -v krb:/krb karboduck/krbm mining-spend-key mi
 * По умолчанию докер-майнер использует все доступные потоки процессора. Если потоков 8, то будут использоваться все 8. Если надо использовать другое число, просто указывайте в конце кол-во. Например, 7 потоков. 
 
 ```
-docker run -it --rm --pull always -v krb:/krb karboduck/krbm mining-spend-key mining-view-key 7
+docker run -it --rm --pull always --name krbm -v krb:/krb karboduck/krbm mining-spend-key mining-view-key 7
 ```
 
 * При первом запуске майнер будет выкачивать блокчейн Карбо, что может занять от 30 минут до нескольких часов. При последующих запусках на том же компьютере блокчейн уже будет храниться в docker volume с именем "krb".
