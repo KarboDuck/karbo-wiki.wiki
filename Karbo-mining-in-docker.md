@@ -20,6 +20,8 @@
 ```
 docker run -it --rm --pull always --name krbm -v krb:/krb karboduck/krbm mining-spend-key mining-view-key
 ```
+Заменить в примере `mining-spend-key` и `mining-view-key` на свои реальные ключи.
+
 [Как получить ключи для майнинга](https://github.com/KarboDuck/karbo-wiki/wiki/How-to-get-keys-for-mining)
 
 ## Детали
