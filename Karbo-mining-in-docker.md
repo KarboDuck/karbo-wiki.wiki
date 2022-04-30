@@ -1,28 +1,19 @@
 ###  **!!Альфа версия!!**
 
+## Преимущества
+* Запуск одной командой.
+* Обновлять майнер вручную не надо, при каждом запуске это делается автоматически.
+* Скорость майнинга на 20% выше чем в чистом Windows.
+* Одновременно с майнером в докере можно запускать обычный кошелек без перенастроек портов. Теперь они не используют один порт и не мешают друг друга.
+* Если использовать обычный консольный майнер и обычный кошелек в одной системе, то они переписывают кэш и при следующем запуске сканируют блокчейн заново, из-за чего он запускается на 1-2 минуты дольше. При использовании майнера в докере этого не происходит.
+
 # Подготовка к запуску
 
 Скачать и установить [Docker](https://docs.docker.com/get-docker/)
 
-Запуск для каждой системы (Windows, Linux, Mac) выполняется индивидуальной командой. Связано с тем, что блокчейн на каждой системе хранится по разному пути, и его надо указывать в параметрах запуска. Внутрь docker images засовывать такой большой файл не логично. Если найду способ сделать универсальный запуск, обновлю.
+## Запуск
 
-## Запуск в Windows
 
-```
-docker run --rm -it -v %AppData%\karbowanec:/root/.karbowanec karboduck/karbo-miner /root/karbowanecd --mining-spend-key 1111 --mining-view-key 2222 --mining-threads 1 --log-hashrate
-```
-
-## Запуск в Linux
-
-```
-docker run --rm -it -v ~/.karbowanec:/root/.karbowanec karboduck/karbo-miner /root/karbowanecd --mining-spend-key 1111 --mining-view-key 2222 --mining-threads 1 --log-hashrate
-```
-
-## Запуск в Macos
-
-```
-docker run --rm -it -v ~/Library/Application\ support/karbowanec:/root/.karbowanec karboduck/karbo-miner /root/karbowanecd --mining-spend-key 1111 --mining-view-key 2222 --mining-threads 1 --log-hashrate
-```
 
 На M1 майнер запускается, но работает приблизительно в 5-10 раз медленее чем нативный майнер. Связано с тем что для докера приходится использовать Ubuntu amd64, а не arm64. Ubunutu arm64 работал бы быстрее, но для нее нет arm64 бинарников karbowanecd.
 
