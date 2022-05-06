@@ -16,6 +16,7 @@
 * [Карбо для новичков](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-for-begginers-(ELI5))
 * [Манифест Карбо(ванца)](https://pastebin.com/QnbmUkVf)
 * [Как Карбо противостоит атакам 51%](https://medium.com/@karbo.org/prevent-transaction-cancellation-in-51-attack-79ba03d191f0)
+* [Как поднять ноду Карбо одной командой](https://github.com/KarboDuck/karbo-wiki/wiki/Create-karbo-node-in-docker)
 * [How to setup Karbo node [Linux VPS]](https://github.com/seredat/karbowanec/wiki/How-to-setup-KARBO-masternode)
 
 ### Где скачать кошелек:
