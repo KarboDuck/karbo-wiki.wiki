@@ -35,6 +35,7 @@
 * [Инструкция по майнингу в консольном кошельке (En)](https://docs.karbo.org/#/mining)
 * [Майнинг в WSL2 (на 20%+ быстрее чем в Windows)](https://github.com/KarboDuck/karbo-wiki/wiki/Mining-in-WSL2)
 * [Майнинг Карбо в Docker (на 20%+ быстрее чем в Windows)](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-mining-in-docker)
+* [Скрипт для майнінгу Карбо в Linux чи WSL2](https://github.com/KarboDuck/karbo-wiki/wiki/Karbo-mining-linux-script)
 * [Как получить ключи для майнинга](https://github.com/KarboDuck/karbo-wiki/wiki/How-to-get-keys-for-mining)
 * [Уведомления о найденных блоках в Телеграм (пункт №13)](https://youni.world/ru/kriptovalyuta/p/zapusk-karbowanec-na-android)
 * [Запускаем майнер Karbo на Android](https://telegra.ph/Zapuskaem-majner-Karbo-na-Android-01-15)
